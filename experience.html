@@ -2,43 +2,124 @@
 <html>
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Manufacturing Experience Center</title>
 
 <style>
 
-body{
-font-family:Segoe UI,sans-serif;
-background:#0b1f33;
-color:white;
+*{
 margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+background:
+linear-gradient(
+rgba(4,18,33,0.78),
+rgba(4,18,33,0.78)
+),
+url('Image1.png');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+color:white;
+min-height:100vh;
+
 padding:40px;
 }
 
-h1{
+.hero{
 text-align:center;
-margin-bottom:50px;
+margin-bottom:60px;
+padding-top:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.subtitle{
+font-size:22px;
+opacity:.9;
+margin-bottom:40px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+margin-bottom:60px;
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:42px;
+margin-bottom:5px;
+}
+
+.stat p{
+opacity:.8;
 }
 
 .grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+max-width:1600px;
+margin:auto;
 }
 
 .card{
-background:#173b61;
+
+background:rgba(23,59,97,0.82);
+
+backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,0.12);
+
 padding:30px;
-border-radius:15px;
+
+border-radius:20px;
+
 cursor:pointer;
-transition:.3s;
+
+transition:0.3s;
 }
 
 .card:hover{
-transform:translateY(-5px);
+
+transform:translateY(-10px);
+
+background:rgba(35,82,130,0.9);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
 }
 
-h2{
-margin-bottom:10px;
+.card h2{
+font-size:34px;
+margin-bottom:20px;
+}
+
+.card p{
+line-height:1.6;
+font-size:20px;
+}
+
+.footer{
+text-align:center;
+margin-top:60px;
+opacity:.7;
+font-size:16px;
 }
 
 </style>
@@ -47,34 +128,109 @@ margin-bottom:10px;
 
 <body>
 
+<div class="hero">
+
 <h1>Manufacturing Experience Center</h1>
+
+<div class="subtitle">
+Explore our Smart Manufacturing & IS4.0 Expertise
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h2>177+</h2>
+<p>Experts</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h2>5</h2>
+<p>Manufacturing Domains</p>
+</div>
+
+</div>
+
+</div>
 
 <div class="grid">
 
-<div class="card" onclick="window.location.href='stamping.html'">
+<div class="card"
+onclick="window.location.href='stamping.html'">
+
 <h2>Stamping</h2>
-<p>Buy Part, Tooling Process, Geometrical Stamping, Capacity & Reliability, Cost Assistance</p>
+
+<p>
+Buy Part<br>
+Tooling Process<br>
+Geometrical Stamping<br>
+Capacity & Reliability<br>
+Cost Assistance
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Welding</h2>
-<p>Layout Design, Jigs Design, PEA, Process Planning, Technical Documentation</p>
+
+<p>
+Layout Design & Architecture<br>
+Jigs Design Solutions<br>
+Business Study Pilot (PEA)<br>
+Process Planner & Preparation<br>
+Technical Documentation
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Painting</h2>
-<p>Painting Preparation and Painting Process</p>
+
+<p>
+Painting Preparation<br>
+Painting Process
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Underbody</h2>
-<p>Machining, Assembly Development, Quality Assurance, Engine Industrialization</p>
+
+<p>
+Machining Process<br>
+Assembly & Process Development<br>
+Process Control & Quality Assurance<br>
+Engine Line Industrialization
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Assembly</h2>
-<p>Fastening, Robotics, Automation, Pre-Project Engineering, On-Site Engineering</p>
+
+<p>
+Design for Manufacturing<br>
+Pre‑Project Technical Leader<br>
+Fastening Pilot<br>
+Assembly Preparation<br>
+Robotic Solutions
+</p>
+
 </div>
+
+</div>
+
+<div class="footer">
+
+Capgemini Engineering • Smart Manufacturing & IS4.0
 
 </div>
 
