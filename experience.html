@@ -1,26 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Manufacturing Experience Center</title>
 
 <style>
 
 *{
-margin:0;f
+margin:0;
 padding:0;
 box-sizing:border-box;
 font-family:'Segoe UI',sans-serif;
 }
 
 body{
+
 background:
 linear-gradient(
-rgba(4,18,33,0.78),
-rgba(4,18,33,0.78)
+rgba(4,18,33,0.75),
+rgba(4,18,33,0.75)
 ),
-url('./Image1.png');
+url('Image1.png');
 
 background-size:cover;
 background-position:center;
@@ -30,49 +34,48 @@ background-attachment:fixed;
 color:white;
 min-height:100vh;
 
-font-family:'Segoe UI',sans-serif;
+padding:30px;
 }
+
+/* BACK BUTTON */
+
 .back-button{
+
 position:fixed;
 top:20px;
 left:20px;
-
-display:flex;
-align-items:center;
-gap:10px;
 
 padding:14px 24px;
 
 background:white;
 color:#002855;
 
+text-decoration:none;
 font-size:18px;
 font-weight:600;
 
-text-decoration:none;
-
-border-radius:14px;
+border-radius:16px;
 
 box-shadow:0 4px 12px rgba(0,0,0,0.25);
 
-z-index:9999;
-
-transition:0.3s;
+z-index:999;
 }
 
 .back-button:hover{
-transform:translateY(-2px);
-background:#f4f4f4;
+background:#f1f1f1;
 }
+
+/* HERO */
+
 .hero{
 text-align:center;
-margin-bottom:40px;
-padding-top:20px;
+margin-top:40px;
+margin-bottom:50px;
 }
 
 .hero h1{
-font-size:48px;
-margin-bottom:15px;
+font-size:68px;
+margin-bottom:20px;
 }
 
 .subtitle{
@@ -81,10 +84,12 @@ opacity:.9;
 margin-bottom:40px;
 }
 
+/* KPIs */
+
 .stats{
 display:flex;
 justify-content:center;
-gap:60px;
+gap:80px;
 flex-wrap:wrap;
 margin-bottom:60px;
 }
@@ -94,75 +99,86 @@ text-align:center;
 }
 
 .stat h2{
-font-size:42px;
-margin-bottom:5px;
+font-size:54px;
+margin-bottom:10px;
 }
 
 .stat p{
-opacity:.8;
+font-size:22px;
 }
 
+/* CARDS */
+
 .grid{
+
 display:flex;
 flex-wrap:wrap;
 justify-content:center;
 gap:30px;
 
-max-width:1600px;
+max-width:1700px;
 margin:auto;
 }
 
 .card{
 
-background:rgba(23,59,97,0.82);
+width:360px;
+height:320px;
 
-backdrop-filter:blur(10px);
+background:rgba(23,59,97,0.88);
 
-border:1px solid rgba(255,255,255,0.12);
+border:1px solid rgba(255,255,255,0.15);
+
+border-radius:24px;
 
 padding:30px;
 
-border-radius:20px;
-
 cursor:pointer;
 
-transition:0.3s;
+transition:.3s;
+
+display:flex;
+flex-direction:column;
 }
 
 .card:hover{
 
-transform:translateY(-10px);
+transform:translateY(-8px);
 
-background:rgba(35,82,130,0.9);
+background:rgba(35,82,130,0.95);
 
-box-shadow:0 20px 40px rgba(0,0,0,0.4);
+box-shadow:0 15px 35px rgba(0,0,0,.35);
 }
 
 .card h2{
-font-size:34px;
+font-size:32px;
 margin-bottom:20px;
 }
 
 .card p{
+font-size:18px;
 line-height:1.6;
-font-size:20px;
 }
+
+/* FOOTER */
 
 .footer{
 text-align:center;
-margin-top:60px;
-opacity:.7;
+margin-top:50px;
 font-size:16px;
+opacity:.8;
 }
 
 </style>
 
 </head>
-<img src="Image1.png" width="300">
+
 <body>
-    <a href="index.html" class="back-button">
+
+<a href="index.html" class="back-button">
 ← Back
 </a>
+
 <div class="hero">
 
 <h1>Manufacturing Experience Center</h1>
@@ -234,41 +250,4 @@ Painting Process
 
 </div>
 
-<div class="card">
-
-<h2>Underbody</h2>
-
-<p>
-Machining Process<br>
-Assembly & Process Development<br>
-Process Control & Quality Assurance<br>
-Engine Line Industrialization
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>Assembly</h2>
-
-<p>
-Design for Manufacturing<br>
-Pre‑Project Technical Leader<br>
-Fastening Pilot<br>
-Assembly Preparation<br>
-Robotic Solutions
-</p>
-
-</div>
-
-</div>
-
-<div class="footer">
-
-Capgemini Engineering • Smart Manufacturing & IS4.0
-
-</div>
-
-</body>
-
-</html>
+<div class="
